@@ -118,9 +118,9 @@ Returns a PNG image showing the original image alongside the density map, with t
 
 ## Research Background
 
-This model was developed and validated at NRSC (National Remote Sensing Centre, ISRO) for crowd density estimation in Indian public spaces. Key findings:
+This model was developed and validated at NRSC (National Remote Sensing Centre, ISRO) for crowd density estimation. Key findings:
 
-- Achieved MAE ~98-100 on dense crowd scenes (ShanghaiTech Part A)
+- Achieved MAE ~98-100 on dense crowd scenes (ShanghaiTech dataset)
 - Outperformed full VGG16 and VGG19 baselines
 - Successfully generalised to unseen Indian crowd datasets without retraining
 - Demonstrated strong cross-domain robustness
