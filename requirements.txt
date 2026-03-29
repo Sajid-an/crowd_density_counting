@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+torch
+torchvision
+pillow
+matplotlib
+numpy
+huggingface-hub
+python-multipart

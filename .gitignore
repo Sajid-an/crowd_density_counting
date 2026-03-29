@@ -1,0 +1,9 @@
+crowdenv/
+__pycache__/
+.env
+*.pyc
+*.pth
+inference/results/
+crowd_counting/
+checkpoints/
+crowd_density_vggSmall/
